@@ -45,12 +45,12 @@ Total: **3,429** lines of code across **18** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 0 | 6 | 0 | 0 | 0 | 7 |
-| last60d | 2026-10-13 | 0 | 6 | 0 | 0 | 0 | 7 |
-| 90d | 2026-09-13 | 0 | 6 | 0 | 0 | 0 | 7 |
-| last180d | 2026-06-15 | 0 | 12 | 1 | 0 | 0 | 12 |
-| 360d | 2025-12-17 | 0 | 40 | 2 | 0 | 0 | 40 |
-| last720d | 2024-12-22 | 0 | 56 | 2 | 0 | 0 | 112 |
+| 30d | 2026-11-13 | 0 | 6 | 0 | 0 | 0 | 7 |
+| last60d | 2026-10-14 | 0 | 6 | 0 | 0 | 0 | 7 |
+| 90d | 2026-09-14 | 0 | 6 | 0 | 0 | 0 | 7 |
+| last180d | 2026-06-16 | 0 | 12 | 1 | 0 | 0 | 9 |
+| 360d | 2025-12-18 | 0 | 40 | 2 | 0 | 0 | 40 |
+| last720d | 2024-12-23 | 0 | 56 | 2 | 0 | 0 | 112 |
 
 ## Improve this data
 
@@ -61,4 +61,4 @@ Install metadata for neoss lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261212.yml` · 2026-12-12T13:00:53Z._
+_Snapshot: `data/card/261213.yml` · 2026-12-13T10:53:18Z._
