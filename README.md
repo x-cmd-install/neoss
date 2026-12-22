@@ -31,7 +31,7 @@ Total: **3,429** lines of code across **18** files in the top 5 languages.
 ## Release
 
 - **Latest**: `1.1.11` (2024-11-16)
-- **Last commit**: 2026-12-17
+- **Last commit**: 2026-12-21
 
 ## Popularity
 
@@ -39,18 +39,18 @@ Total: **3,429** lines of code across **18** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 11 · **Merged PRs**: 308 · **Open PRs**: 6 · **Closed issues**: 2 · **Open issues**: 3 · **Commits**: 690
+- **Releases**: 11 · **Merged PRs**: 309 · **Open PRs**: 6 · **Closed issues**: 2 · **Open issues**: 3 · **Commits**: 692
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 0 | 8 | 1 | 0 | 0 | 9 |
-| last60d | 2026-10-22 | 0 | 8 | 1 | 0 | 0 | 9 |
-| 90d | 2026-09-22 | 0 | 8 | 1 | 0 | 0 | 9 |
-| last180d | 2026-06-24 | 0 | 11 | 2 | 0 | 0 | 10 |
-| 360d | 2025-12-26 | 0 | 42 | 3 | 0 | 0 | 42 |
-| last720d | 2024-12-31 | 0 | 58 | 3 | 0 | 0 | 116 |
+| 30d | 2026-11-22 | 0 | 9 | 1 | 0 | 0 | 10 |
+| last60d | 2026-10-23 | 0 | 9 | 1 | 0 | 0 | 10 |
+| 90d | 2026-09-23 | 0 | 9 | 1 | 0 | 0 | 10 |
+| last180d | 2026-06-25 | 0 | 11 | 2 | 0 | 0 | 11 |
+| 360d | 2025-12-27 | 0 | 43 | 3 | 0 | 0 | 43 |
+| last720d | 2025-01-01 | 0 | 59 | 3 | 0 | 0 | 118 |
 
 ## Improve this data
 
@@ -61,4 +61,4 @@ Install metadata for neoss lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T03:11:22Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T04:54:25Z._
