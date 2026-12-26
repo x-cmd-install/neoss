@@ -14,11 +14,11 @@ x install neoss
 
 ## Code insight
 
-Total: **3,429** lines of code across **18** files in the top 5 languages.
+Total: **3,455** lines of code across **18** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Json | 2,437 | 0 | 0 | 7 |
+| Json | 2,463 | 0 | 0 | 7 |
 | TypeScript | 604 | 176 | 107 | 8 |
 | JavaScript | 388 | 26 | 59 | 2 |
 | Markdown | 0 | 39 | 18 | 1 |
@@ -31,7 +31,7 @@ Total: **3,429** lines of code across **18** files in the top 5 languages.
 ## Release
 
 - **Latest**: `1.1.11` (2024-11-16)
-- **Last commit**: 2026-12-21
+- **Last commit**: 2026-12-25
 
 ## Popularity
 
@@ -39,18 +39,18 @@ Total: **3,429** lines of code across **18** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 11 · **Merged PRs**: 309 · **Open PRs**: 6 · **Closed issues**: 2 · **Open issues**: 3 · **Commits**: 692
+- **Releases**: 11 · **Merged PRs**: 310 · **Open PRs**: 6 · **Closed issues**: 2 · **Open issues**: 3 · **Commits**: 694
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 0 | 9 | 1 | 0 | 0 | 10 |
-| last60d | 2026-10-26 | 0 | 9 | 1 | 0 | 0 | 10 |
-| 90d | 2026-09-26 | 0 | 9 | 1 | 0 | 0 | 10 |
-| last180d | 2026-06-28 | 0 | 11 | 2 | 0 | 0 | 11 |
-| 360d | 2025-12-30 | 0 | 43 | 3 | 0 | 0 | 43 |
-| last720d | 2025-01-04 | 0 | 59 | 3 | 0 | 0 | 118 |
+| 30d | 2026-11-26 | 0 | 10 | 1 | 0 | 0 | 11 |
+| last60d | 2026-10-27 | 0 | 10 | 1 | 0 | 0 | 11 |
+| 90d | 2026-09-27 | 0 | 10 | 1 | 0 | 0 | 11 |
+| last180d | 2026-06-29 | 0 | 12 | 2 | 0 | 0 | 12 |
+| 360d | 2025-12-31 | 0 | 44 | 3 | 0 | 0 | 44 |
+| last720d | 2025-01-05 | 0 | 60 | 3 | 0 | 0 | 120 |
 
 ## Improve this data
 
@@ -61,4 +61,4 @@ Install metadata for neoss lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261225.yml` · 2026-12-25T03:54:36Z._
+_Snapshot: `data/card/261226.yml` · 2026-12-26T03:52:46Z._
